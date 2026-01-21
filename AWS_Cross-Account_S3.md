@@ -1,7 +1,4 @@
 # AWS Cross-Account S3 Access Using IAM Role
-
-This document explains a **real-world, production-ready demo** of providing **cross-account S3 access using IAM Roles**. These steps are corrected, structured, and suitable for hands-on labs, README.md, blogs, or interviews.
-
 ---
 
 ## Scenario Overview
